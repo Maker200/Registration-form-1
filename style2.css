@@ -1,0 +1,25 @@
+
+
+table{
+    border: collapse;
+}
+form{
+    background-color: #7c148a;
+    color: rgb(43, 226, 98);
+}
+
+td{
+    padding: 8px;
+}
+h1{
+    color: brown;
+}
+p{
+    color: #1900ff;
+}
+td{
+    font-size: large;
+    font-family: 'Times New Roman', Times, serif;
+    font-display: auto;
+    
+}
